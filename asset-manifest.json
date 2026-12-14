@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/levitt-pa-app2/static/css/main.f855e6bc.css",
+    "main.js": "/levitt-pa-app2/static/js/main.97ecfe64.js",
+    "static/js/453.a9a848a3.chunk.js": "/levitt-pa-app2/static/js/453.a9a848a3.chunk.js",
+    "static/media/logo.svg": "/levitt-pa-app2/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/levitt-pa-app2/index.html",
+    "main.f855e6bc.css.map": "/levitt-pa-app2/static/css/main.f855e6bc.css.map",
+    "main.97ecfe64.js.map": "/levitt-pa-app2/static/js/main.97ecfe64.js.map",
+    "453.a9a848a3.chunk.js.map": "/levitt-pa-app2/static/js/453.a9a848a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.97ecfe64.js"
+  ]
+}
